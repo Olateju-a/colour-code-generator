@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monochromatic Color Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>MonoGen</h1>
+        <p>Click Generate or press Spacebar</p>
+        <div class="controls">
+            <button id="format-toggle" class="btn secondary">Format: HEX</button>
+            <button id="generate-btn" class="btn primary">Generate Colours</button>
+        </div>
+    </header>
+
+    <main id="app">
+        <div id="colors-container" class="palette-grid">
+            <!-- Cards injected by JS -->
+        </div>
+    </main>
+    <script type="module" src="main.js"></script>
+</body>
+
+</html>
